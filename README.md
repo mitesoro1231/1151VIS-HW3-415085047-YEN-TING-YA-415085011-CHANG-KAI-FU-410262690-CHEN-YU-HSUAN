@@ -6,7 +6,7 @@
 - **原文**：QSearch〈[街頭陸戰遇上網路空戰：沈伯洋車掃、蔣萬安走夜市，社群在聊什麼？](https://www.qsearch.cc/blog/2026/11/2026-taipei-mayoral-street-campaign-social-volume/)〉（2026/11/17）
 - **線上版**：<https://victorien1963.github.io/1151VIS-HW3-415085047-YEN-TING-YA-415085011-CHANG-KAI-FU-410262690-CHEN-YU-HSUAN/>
 - **GitHub**：<https://github.com/victorien1963/1151VIS-HW3-415085047-YEN-TING-YA-415085011-CHANG-KAI-FU-410262690-CHEN-YU-HSUAN>
-- **YouTube 互動影片**：（錄影後補上連結）
+- **YouTube 互動影片**：<https://youtu.be/gzYY9xtc0DM>
 
 **怎麼看成品**　直接開上面的線上版。也可以從 GitHub 的 **Code → Download ZIP** 下載並解壓，用 Chrome、Safari 或 Edge 開啟 `index.html`；D3、地圖和資料都放在 repo 裡，不需要網路。
 
